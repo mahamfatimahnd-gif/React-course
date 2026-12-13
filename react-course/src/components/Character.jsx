@@ -35,7 +35,7 @@ export default function Character() {
       // zigzag: right, left, right, left, right
       const right = document.documentElement.clientWidth - endW - 8;
       const endX = 8 + (right - 8) * (0.5 + 0.5 * Math.cos(page * Math.PI * 4));
-      const endY = 90 + page * (window.innerHeight - endW * 1.92 - 110);
+      const endY = 80 + page * (window.innerHeight - endW * 1.92 - 110);
       const startY = start.top + window.scrollY;
 
       el.style.width = `${start.width + (endW - start.width) * move}px`;
