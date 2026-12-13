@@ -1,1 +1,42 @@
 @import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap");
+
+
+html { scroll-behavior: smooth; }
+body { font-family: Fredoka, sans-serif; background: #F5EFC6; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@keyframes hover { 50% { transform: translateY(-10px) rotate(3deg); } }
+.hovering { animation: hover 4s ease-in-out 3s infinite; }
+@media (prefers-reduced-motion: reduce) { .hovering { animation: none; } }
+
+.face { display: none; }
+[data-face="0"] .face0, [data-face="1"] .face1, [data-face="2"] .face2, [data-face="3"] .face3 { display: inline; }
+
+.bubble { position: absolute; z-index: 1; bottom: 87%; left: 50%; transform: translateX(-50%); white-space: nowrap; }
+[data-side="left"] .bubble { left: 0; transform: none; }
+[data-side="right"] .bubble { left: auto; right: 0; transform: none; }
+
+/* design layer */
+body { background-image: radial-gradient(#A5BCD6 1.5px, transparent 1.5px); background-size: 26px 26px; }
+h1, h2, h3 { font-family: "Bodoni Moda", serif; }
+h2 { font-size: 2.4rem; }
+h2::after { content: ""; display: block; width: 4rem; height: 6px; margin-top: .5rem; border-radius: 9px; background: #A5BCD6; }
+footer h2::after { margin-inline: auto; }
+.grid { counter-reset: card; }
+.grid > article { counter-increment: card; position: relative; overflow: hidden; border: 0; border-radius: 28px 6px; padding: 2rem; box-shadow: 8px 8px 0 #23181522; transition: translate .25s, rotate .25s, box-shadow .25s; }
+.grid > article::after { content: "0" counter(card); position: absolute; right: 1rem; bottom: -.4rem; font: 800 4.5rem "Bodoni Moda", serif; opacity: .14; }
+.grid > article:hover { translate: 0 -8px; rotate: -1deg; box-shadow: 14px 16px 0 #23181533; }
+.grid > article:nth-child(4n+1) { background: #4D0E12; }
+.grid > article:nth-child(4n+2) { background: #A5BCD6; }
+.grid > article:nth-child(4n+3) { background: #4A2E27; }
+.grid > article:nth-child(4n+4) { background: #231815; }
+.grid > article:nth-child(odd) h3, .grid > article:nth-child(odd) p, .grid > article:nth-child(4n+4) h3, .grid > article:nth-child(4n+4) p { color: #F5EFC6; }
+.ribbon { overflow: hidden; white-space: nowrap; rotate: -2deg; margin-top: 3rem; padding: 1rem 0; background: #4D0E12; color: #F5EFC6; font: 500 1.5rem "Bodoni Moda", serif; }
+.ribbon > div { display: inline-block; animation: slide 18s linear infinite; }
+@keyframes slide { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ribbon > div { animation: none; } }
