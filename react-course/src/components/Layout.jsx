@@ -3,8 +3,8 @@ import Navbar from "./Navbar";
 import Footer from "./Footer";
 const dots = {
   backgroundColor: "#F5EFC6",
-  backgroundImage: "radial-gradient(red 8px, transparent 8px)",
-  backgroundSize: "40px 40px",
+  backgroundImage: "radial-gradient(rgba(74, 46, 39, 0.18) 1.5px, transparent 1.5px)",
+  backgroundSize: "24px 24px",
 };
 
 
