@@ -22,7 +22,7 @@ export const education = [
 
 export const links = [
   ["mahamfatimahnd@gmail.com", "mailto:mahamfatimahnd@gmail.com"],
-  ["WhatsApp +92 326 6692488", "https://wa.me/923266692488"],
+  
   ["LinkedIn", "https://linkedin.com/in/maham-fatima-347657339"],
 ];
 
