@@ -1,12 +1,12 @@
 import { Outlet } from "react-router-dom";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
-
 const dots = {
   backgroundColor: "#F5EFC6",
-  backgroundImage: "radial-gradient(#8ba6c9 2px, transparent 2px)",
-  backgroundSize: "26px 26px",
+  backgroundImage: "radial-gradient(red 8px, transparent 8px)",
+  backgroundSize: "40px 40px",
 };
+
 
 export default function Layout() {
   return (
