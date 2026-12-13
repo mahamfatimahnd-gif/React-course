@@ -40,3 +40,17 @@ footer h2::after { margin-inline: auto; }
 .ribbon > div { display: inline-block; animation: slide 18s linear infinite; }
 @keyframes slide { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .ribbon > div { animation: none; } }
+/* door cards */
+.grid > article { perspective: 900px; }
+.door { position: absolute; top: 0; bottom: 0; width: 50%; z-index: 3; background: #6B4436; box-shadow: inset 0 0 0 8px #6B4436, inset 0 0 0 10px rgba(245, 239, 198, .45); backface-visibility: hidden; transition: transform 1.4s ease; transition-delay: .3s; pointer-events: none; }
+.door::after { content: ""; position: absolute; top: 50%; width: 12px; height: 12px; border-radius: 50%; background: #F5EFC6; }
+.door-left { left: 0; transform-origin: left; border-right: 1px solid #231815; }
+.door-left::after { right: 16px; }
+.door-right { right: 0; transform-origin: right; }
+.door-right::after { left: 16px; }
+.is-open .door-left { transform: rotateY(-105deg); }
+.is-open .door-right { transform: rotateY(105deg); }
+.grid > article:nth-child(2) .door { transition-delay: .6s; }
+.grid > article:nth-child(3) .door { transition-delay: .9s; }
+.grid > article:nth-child(4) .door { transition-delay: 1.2s; }
+@media (prefers-reduced-motion: reduce) { .door { display: none; } }
